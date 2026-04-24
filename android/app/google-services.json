@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009033637712",
+    "project_id": "bunnybites-d0f60",
+    "storage_bucket": "bunnybites-d0f60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009033637712:android:eba96f2f54bc81af794655",
+        "android_client_info": {
+          "package_name": "com.bunnybites"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYBAwtN3dLhuKqfhrZE7u7lhugdbB-N3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
